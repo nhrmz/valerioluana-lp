@@ -1,0 +1,794 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light" />
+<meta name="description" content="JVPは乗馬専用パーソナルトレーニング。形を直すのではなく、悩みが起きやすい身体の条件を直します。前傾・膝が鞍から離れる・お尻が跳ねる・馬が動かない・力を抜けない。体験トレーニングは60分＋40分、対面（文京区白山・白山駅徒歩5分）／オンライン。料金はキャンペーンにより変動します。AI騎乗フォーム分析アプリJVP RIDER LABは最初の1回無料。" />
+<link rel="icon" href="ogp.jpg" />
+<title>乗馬専用パーソナルトレーニング JVP｜ライダーの身体から悩みを解く｜VaLerio Luana</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#16283f; --navy2:#0f1e31; --ink:#26313d; --muted:#5d6a76;
+  --paper:#fbf9f4; --paper2:#f4efe4; --line:#e3dccb; --gold:#a67c44; --gold2:#c8a468;
+  --green:#06b84f; --green-d:#049a41; --white:#fff; --radius:18px;
+  --shadow:0 14px 36px rgba(22,40,63,.12);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;font-family:"Noto Sans JP","Hiragino Kaku Gothic ProN",sans-serif;color:var(--ink);background:var(--paper);font-size:16.5px;line-height:1.75;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3,.serif{font-family:"Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",serif;color:var(--navy);line-height:1.45}
+h1,h2,h3{text-wrap:balance}
+.phrase{display:inline-block}
+.nowrap{white-space:nowrap}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+section{padding:68px 0}
+.eyebrow{letter-spacing:.28em;font-size:11px;font-weight:700;color:var(--gold);text-transform:uppercase;margin:0 0 10px}
+h2{font-size:clamp(26px,4.4vw,38px);margin:0 0 14px;font-weight:600}
+.lead{color:var(--muted);margin:0;max-width:46em}
+.accent{color:var(--gold)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:54px;padding:13px 28px;border-radius:999px;font-weight:700;text-decoration:none;font-size:16px;line-height:1.4;transition:transform .15s,background .15s}
+.btn-line{background:var(--green);color:#fff;box-shadow:0 8px 20px rgba(6,184,79,.32)}
+.btn-line:hover{background:var(--green-d)}
+.btn-outline{border:1.5px solid var(--navy);color:var(--navy);background:#fff}
+.btn-outline:hover{background:var(--paper2)}
+.btn:active{transform:scale(.98)}
+.line-ico{width:22px;height:22px;flex:none}
+
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.header-in{display:flex;align-items:center;gap:20px;min-height:64px}
+.logo{text-decoration:none;line-height:1.25;flex:none}
+.logo .name{font-family:"Noto Serif JP",serif;font-size:20px;color:var(--navy);letter-spacing:.02em}
+.logo .sub{font-size:10.5px;color:var(--muted);letter-spacing:.08em}
+nav.main{display:flex;gap:4px;margin-left:auto}
+nav.main a{text-decoration:none;font-size:14px;font-weight:500;color:var(--ink);padding:10px 9px;border-radius:8px;white-space:nowrap}
+nav.main a:hover{background:var(--paper2)}
+.header-cta{margin-left:8px;min-height:44px;padding:9px 20px;font-size:14.5px;flex:none}
+
+.hero{padding:44px 0 56px;background:linear-gradient(180deg,#f7f2e7 0%,var(--paper) 78%)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+.hero h1{font-size:clamp(30px,4.6vw,46px);font-weight:600;margin:0 0 18px}
+.hero h1 .accent{background:linear-gradient(transparent 68%,#ecd9ae 68%)}
+.hero-lead{margin:0 0 8px}
+.hero-lead b{color:var(--navy);background:linear-gradient(transparent 62%,#f0dfbc 62%)}
+.hero-note{margin:0 0 18px;color:var(--muted);font-size:15px}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px;padding:0;list-style:none}
+.badges li{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:13.5px;font-weight:700;color:var(--navy);line-height:1.5;white-space:nowrap}
+.badges li.dark{background:var(--navy);color:#fff;border-color:var(--navy)}
+.badges li.gold{background:#8f6a38;color:#fff;border-color:#8f6a38;font-size:14.5px;padding:7px 16px}
+.hero-figure{margin:0}
+.hero-photo{display:grid;grid-template-rows:1.28fr .72fr;gap:10px;aspect-ratio:4/4.4}
+.hero-photo img{width:100%;height:100%;object-fit:cover;box-shadow:var(--shadow)}
+.hp-main-wrap{position:relative;overflow:hidden;border-radius:190px 190px var(--radius) var(--radius);box-shadow:var(--shadow)}
+.hp-main-wrap img{box-shadow:none}
+.stamp{position:absolute;left:18px;bottom:20px;background:var(--navy2);color:#fff;border:3px solid #fff;border-radius:10px;padding:13px 22px 15px;transform:rotate(-5deg);line-height:1.4;box-shadow:0 0 0 1.5px var(--gold2),0 16px 30px rgba(15,30,49,.45),0 4px 10px rgba(15,30,49,.3)}
+.stamp::after{content:"";position:absolute;inset:5px;border:1.5px dashed rgba(200,164,104,.95);border-radius:6px;pointer-events:none}
+.stamp small{display:block;position:relative;z-index:1;font-size:11.5px;font-weight:700;letter-spacing:.1em;color:var(--gold2)}
+.stamp strong{display:block;position:relative;z-index:1;font-family:"Noto Serif JP",serif;font-size:21px;white-space:nowrap}
+.hero-photo .hp-sub{border-radius:var(--radius);object-position:center 38%}
+.hero-caption{font-size:13px;color:var(--muted);margin:10px 4px 0;text-align:center;line-height:1.6}
+.trial-card{background:#fff;border:1.5px solid var(--gold2);border-radius:var(--radius);padding:20px 22px;box-shadow:var(--shadow)}
+.trial-card .tc-label{display:flex;align-items:center;gap:10px;font-weight:900;color:var(--navy);font-size:15px;margin:0 0 4px}
+.trial-card .tc-label .tag{background:var(--gold);color:#fff;font-size:11.5px;padding:3px 10px;border-radius:999px;letter-spacing:.06em;white-space:nowrap}
+.trial-card .tc-main{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 12px;margin:2px 0 4px}
+.trial-card .tc-spec{font-weight:700;color:var(--navy)}
+.trial-card .tc-price{font-family:"Noto Serif JP",serif;font-size:23px;font-weight:700;color:var(--navy);line-height:1.2;white-space:nowrap}
+.trial-card .tc-price small{font-size:13px;font-family:"Noto Sans JP",sans-serif;font-weight:700}
+.trial-card .tc-was{color:var(--muted);font-size:14px}
+.trial-card .tc-sub{margin:0 0 14px;font-size:13.5px;color:var(--muted);line-height:1.7}
+.trial-card .btn{width:100%}
+.hero-sub-cta{text-align:center;margin:12px 0 0}
+.hero-sub-cta a{font-size:14px;font-weight:700;color:var(--navy);text-underline-offset:4px;padding:8px 6px;display:inline-block;line-height:1.6}
+
+.trust{background:var(--navy);color:#fff;padding:22px 0}
+.trust-in{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;text-align:center}
+.trust .t-num{font-family:"Noto Serif JP",serif;font-size:24px;font-weight:700;line-height:1.3}
+.trust .t-label{font-size:12.5px;color:#c6d0dc;line-height:1.6}
+.trust .t-num.gold{color:var(--gold2)}
+
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:30px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:30px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.card .card-body{padding:22px}
+.card h3{margin:0 0 8px;font-size:19px}
+.card p{margin:0;color:var(--muted);font-size:15px}
+.card .ph{aspect-ratio:16/10;overflow:hidden;position:relative}
+.card .ph img{width:100%;height:100%;object-fit:cover}
+.num{font-family:"Noto Serif JP",serif;color:var(--gold);letter-spacing:.2em;font-size:13px;margin:0 0 6px}
+
+.check-list{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:12px}
+.check-list li{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 20px 16px 52px;position:relative;font-weight:500}
+.check-list li::before{content:"✓";position:absolute;left:18px;top:14px;width:24px;height:24px;border-radius:50%;background:var(--gold);color:#fff;font-weight:900;font-size:14px;display:flex;align-items:center;justify-content:center;line-height:1}
+.check-list li b{color:var(--navy)}
+.worry-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:26px;padding:0;list-style:none}
+.worry-list li{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px;font-weight:700;color:var(--navy);text-align:center;line-height:1.6}
+
+.white-sec{background:#fff;border-block:1px solid var(--line)}
+.eval-tags{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0;padding:0;list-style:none}
+.eval-tags li{border:1px solid var(--gold2);color:var(--navy);border-radius:999px;padding:7px 16px;font-size:14px;font-weight:700;background:var(--paper);white-space:nowrap}
+.note-box{margin:22px 0 0;background:var(--paper2);border:1px solid var(--line);border-radius:14px;padding:18px 22px;font-size:15px}
+.note-box b{color:var(--navy)}
+
+.flow{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:0;counter-reset:flow}
+.flow li{display:grid;grid-template-columns:40px 1fr;gap:14px;padding:12px 0;border-top:1px solid var(--line);align-items:start}
+.flow li::before{counter-increment:flow;content:counter(flow);width:32px;height:32px;border-radius:50%;background:var(--navy);color:#fff;font-weight:900;font-size:14px;display:flex;align-items:center;justify-content:center;line-height:1;margin-top:2px}
+.flow b{color:var(--navy)}
+.flow span{color:var(--muted);font-size:15px;display:block}
+.price-line{font-family:"Noto Serif JP",serif;font-size:28px;font-weight:700;color:var(--navy);line-height:1.3;margin:14px 0 2px}
+.price-line small{font-size:13px;font-family:"Noto Sans JP",sans-serif;font-weight:700}
+.price-sub{color:var(--muted);font-size:14px;margin:0}
+
+/* pricing */
+.enroll-banner{display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;background:var(--navy);color:#fff;border-radius:var(--radius);padding:20px 24px;margin-top:28px}
+.enroll-banner .eb-label{font-weight:900;letter-spacing:.08em}
+.enroll-banner .eb-normal{color:#c6d0dc;font-size:14.5px}
+.enroll-banner .eb-free{font-family:"Noto Serif JP",serif;font-size:21px;font-weight:700;line-height:1.4}
+.enroll-banner .eb-free b{color:var(--gold2);font-size:30px;white-space:nowrap}
+.plan-list{display:grid;gap:14px;margin-top:18px}
+.plan-row{display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:0;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.plan-row>div{padding:20px 22px}
+.plan-row .pr-head{background:var(--paper2)}
+.plan-row .pr-times{font-family:"Noto Serif JP",serif;font-size:24px;font-weight:700;color:var(--navy);line-height:1.3;white-space:nowrap}
+.plan-row .pr-desc{color:var(--muted);font-size:13.5px;margin-top:4px;line-height:1.6}
+.plan-row .pr-col{border-left:1px solid var(--line)}
+.plan-row .pr-col.cont{background:#fdf6e7}
+.plan-row .pr-label{font-size:12.5px;font-weight:900;letter-spacing:.06em;color:var(--muted);line-height:1.5}
+.plan-row .pr-col.cont .pr-label{color:var(--gold)}
+.plan-row .pr-price{font-family:"Noto Serif JP",serif;font-size:29px;font-weight:700;color:var(--navy);line-height:1.25;white-space:nowrap;margin-top:2px}
+.plan-row .pr-col.cont .pr-price{color:#8f6a38}
+.plan-row .pr-price small{font-size:13px;font-family:"Noto Sans JP",sans-serif;font-weight:700}
+.plan-row .pr-per{color:var(--muted);font-size:13px;white-space:nowrap}
+.unlimited{margin-top:20px;background:var(--navy2);color:#fff;border-radius:var(--radius);padding:28px;box-shadow:var(--shadow)}
+.unlimited .ul-tag{display:inline-block;background:var(--gold);color:#fff;font-size:12px;font-weight:900;letter-spacing:.08em;padding:4px 12px;border-radius:999px;white-space:nowrap}
+.unlimited h3{color:#fff;font-size:26px;margin:12px 0 6px}
+.unlimited p{color:#c6d0dc;margin:0;font-size:15px}
+.unlimited .ul-price{font-family:"Noto Serif JP",serif;font-size:40px;font-weight:700;color:#fff;line-height:1.25;white-space:nowrap;margin:14px 0 2px}
+.unlimited .ul-price small{font-size:14px;font-family:"Noto Sans JP",sans-serif}
+.unlimited ul{margin:16px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:8px 22px}
+.unlimited li{color:#e6ecf3;font-size:14.5px;padding-left:22px;position:relative;line-height:1.6}
+.unlimited li::before{content:"✓";position:absolute;left:0;color:var(--gold2);font-weight:900}
+.included-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin-top:18px;padding:0;list-style:none}
+.included-grid li{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;font-weight:700;color:var(--navy);font-size:14.5px;line-height:1.6;text-align:center}
+.price-notes{margin:20px 0 0;padding:0;list-style:none;color:var(--muted);font-size:13px;line-height:1.8}
+.price-notes li::before{content:"※"}
+@media (max-width:700px){
+  .plan-row{grid-template-columns:1fr 1fr}
+  .plan-row .pr-head{grid-column:1/-1;padding:16px 18px 10px}
+  .plan-row>div{padding:14px 16px 18px}
+  .plan-row .pr-col{border-left:none;border-top:1px solid var(--line)}
+  .plan-row .pr-col.cont{border-left:1px solid var(--line)}
+  .plan-row .pr-price{font-size:clamp(21px,6.4vw,27px)}
+  .plan-row .pr-times{font-size:22px}
+  .unlimited{padding:24px 20px}
+  .unlimited ul{grid-template-columns:1fr}
+  .unlimited .ul-price{font-size:34px}
+  .enroll-banner{padding:18px 20px}
+}
+
+.lab-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+.lab-card{background:var(--navy2);color:#fff;border-radius:var(--radius);padding:32px;box-shadow:var(--shadow)}
+.lab-card h3{color:#fff;font-size:24px;margin:0 0 10px}
+.lab-card p{color:#c6d0dc;margin:0 0 18px;font-size:15px}
+.lab-card .free{font-family:"Noto Serif JP",serif;font-size:22px;color:var(--gold2);font-weight:700;margin:0 0 18px;line-height:1.5}
+.lab-card .btn{width:100%}
+
+.trainer-grid{display:grid;grid-template-columns:300px 1fr;gap:44px;align-items:center}
+.trainer-photo{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);aspect-ratio:4/4.4}
+.trainer-photo img{width:100%;height:100%;object-fit:cover;object-position:top}
+.trainer h3{font-size:28px;margin:0 0 4px}
+.trainer .role{color:var(--gold);font-weight:700;font-size:14px;margin:0 0 16px}
+.trainer p.body{margin:0}
+.qual{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:0;list-style:none}
+.qual li{border:1px solid var(--gold2);color:var(--navy);border-radius:999px;padding:6px 14px;font-size:13.5px;font-weight:700;background:#fff;white-space:nowrap}
+
+.faq-list{display:grid;gap:12px;margin-top:26px}
+details.faq{background:#fff;border:1px solid var(--line);border-radius:14px;padding:4px 20px}
+details.faq summary{cursor:pointer;font-weight:700;color:var(--navy);padding:14px 0;list-style:none;line-height:1.6}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq .a{padding:0 0 16px;color:var(--muted)}
+details.faq .a p{margin:0}
+
+.access-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:28px}
+.access-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px}
+.access-card h3{margin:0 0 14px;font-size:18px}
+.access-card dl{margin:0;display:grid;gap:12px}
+.access-card .row{display:grid;grid-template-columns:96px 1fr;gap:14px}
+.access-card dt{font-weight:900;color:var(--gold);font-size:13.5px;padding-top:2px}
+.access-card dd{margin:0}
+.access-card ul{margin:0;padding:0;list-style:none;display:grid;gap:6px}
+
+.final-cta{background:var(--navy2);color:#fff;text-align:center;padding:76px 0}
+.final-cta h2{color:#fff}
+.final-cta p{color:#c6d0dc;margin:0 auto 8px;max-width:38em}
+.final-cta .fc-price{font-family:"Noto Serif JP",serif;font-size:22px;color:#fff;margin:18px 0 4px;line-height:1.5}
+.final-cta .fc-price b{font-size:40px;white-space:nowrap}
+.final-cta .fc-price small{font-size:15px;font-family:"Noto Sans JP",sans-serif}
+.final-cta .btn{margin-top:20px;min-width:min(420px,100%);font-size:17px;min-height:60px}
+.final-cta .fc-note{font-size:13px;margin-top:14px}
+
+/* voice */
+.voice-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+.voice-card .stars{color:#e8a33d;letter-spacing:3px;margin:0 0 10px}
+.voice-card p{margin:0 0 16px;font-size:15.5px}
+.voice-card .who{margin:0;font-size:13px;color:var(--muted);font-weight:700}
+
+footer{background:#fff;border-top:1px solid var(--line);padding:36px 0 44px;font-size:14px;color:var(--muted)}
+footer .f-name{font-family:"Noto Serif JP",serif;font-size:19px;color:var(--navy);margin:0 0 6px}
+footer p{margin:0 0 4px}
+footer nav{display:flex;flex-wrap:wrap;gap:4px 18px;margin:14px 0}
+footer nav a{padding:8px 2px;display:inline-block;font-weight:700;color:var(--navy);text-underline-offset:4px}
+
+.bottom-cta{display:none}
+
+@media (max-width:960px){
+  nav.main{display:none}
+  .header-cta{margin-left:auto}
+  .hero-grid{grid-template-columns:1fr;gap:26px}
+  .hero{padding:28px 0 44px}
+  .hero-figure{order:3}
+  .hero-photo{aspect-ratio:4/3.1;grid-template-rows:1fr}
+  .hp-main-wrap{border-radius:120px 120px var(--radius) var(--radius)}
+  .stamp{left:14px;bottom:18px;padding:11px 18px 13px}
+  .stamp strong{font-size:18px}
+  .hero-photo .hp-sub{display:none}
+  .hero-copy{display:contents}
+  .hero .eyebrow{order:0;margin-bottom:4px}
+  .hero h1{order:1;font-size:min(27px,6.7vw);line-height:1.55;margin-bottom:12px}
+  .badges{gap:6px}
+  .badges li{font-size:12.5px;padding:5px 11px}
+  .badges li.gold{font-size:13.5px;padding:6px 13px}
+  .hero .badges{order:2;margin-bottom:16px}
+  .hero-lead{order:4;margin-top:18px}
+  .hero-note{order:5}
+  .trial-card{order:6}
+  .grid3,.grid2{grid-template-columns:1fr}
+  .lab-grid{grid-template-columns:1fr;gap:26px}
+  .trainer-grid{grid-template-columns:1fr;gap:26px}
+  .trainer-photo{max-width:320px}
+  .access-grid{grid-template-columns:1fr}
+  .trust-in{grid-template-columns:1fr 1fr;gap:20px 12px}
+  section{padding:44px 0}
+  body{padding-bottom:calc(100px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  .bottom-cta{display:flex;align-items:center;gap:12px;position:fixed;left:0;right:0;bottom:0;z-index:60;background:rgba(255,255,255,.97);border-top:1px solid var(--line);padding:10px 16px calc(10px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));box-shadow:0 -8px 24px rgba(22,40,63,.10)}
+  .bottom-cta .bc-text{line-height:1.35;flex:1 1 auto;min-width:0}
+  .bottom-cta .bc-text .bc-1{font-size:11.5px;font-weight:700;color:var(--muted)}
+  .bottom-cta .bc-text .bc-2{font-family:"Noto Serif JP",serif;font-size:19px;white-space:nowrap;font-weight:700;color:var(--navy)}
+  .bottom-cta .bc-text .bc-2 small{font-size:11.5px;font-family:"Noto Sans JP",sans-serif}
+  .bottom-cta .bc-text .bc-3{font-size:11.5px;font-weight:700;color:var(--muted);line-height:1.4;white-space:nowrap}
+  .bottom-cta .btn{flex:none;min-height:52px;padding:10px 18px;font-size:15px;white-space:nowrap}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* ===== JVP classic: arena & leather ===== */
+:root{
+  --navy:#3a2417; --navy2:#27170d; --ink:#33261a; --muted:#756552;
+  --paper:#f7f1e3; --paper2:#efe4cf; --line:#d8c8ab; --gold:#a97e3f; --gold2:#c9a35c;
+  --green:#234d33; --green-d:#183a26; --radius:6px;
+  --shadow:0 8px 22px rgba(58,36,23,.10);
+  --leather:#3a2417; --leather2:#27170d; --ivory:#f6efe2; --brass:#a97e3f; --brass2:#c9a35c;
+}
+body{background:var(--paper)}
+h1,h2,h3,.serif{color:var(--leather)}
+.eyebrow{font-family:"Cormorant Garamond","Noto Serif JP",serif;font-size:14px;letter-spacing:.32em;color:var(--brass)}
+.eyebrow::before{content:"◆";font-size:8px;letter-spacing:0;margin-right:12px;vertical-align:2px}
+h2{padding-bottom:16px;border-bottom:3px double var(--line)}
+.accent{color:var(--brass)}
+.btn{border-radius:4px;letter-spacing:.04em}
+.btn-line{background:var(--green);border:1px solid var(--brass2);box-shadow:0 6px 16px rgba(35,77,51,.28)}
+.btn-line:hover{background:var(--green-d)}
+.btn-outline{border-color:var(--leather);color:var(--leather);background:transparent}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+
+header{background:rgba(247,241,227,.97);border-bottom:3px double var(--brass)}
+.logo .name{font-family:"Cormorant Garamond","Noto Serif JP",serif;font-size:24px;font-weight:600;letter-spacing:.06em;color:var(--leather)}
+.logo .sub{color:var(--muted)}
+nav.main a{border-radius:2px}
+nav.main a:hover{background:transparent;box-shadow:inset 0 -2px 0 var(--brass)}
+
+.hero{background:radial-gradient(1100px 520px at 82% -10%,#5a3a22 0%,rgba(90,58,34,0) 55%),linear-gradient(160deg,#3d2617 0%,var(--leather2) 72%);color:var(--ivory);border-bottom:3px double var(--brass)}
+.hero h1{color:var(--ivory)}
+.hero h1 .accent{color:var(--brass2);background:none;border-bottom:3px double rgba(201,163,92,.75)}
+.hero-lead{color:#eadfc8}
+.hero-lead b{color:var(--ivory);background:linear-gradient(transparent 62%,rgba(169,126,63,.55) 62%)}
+.hero-note{color:#cbb995}
+.hero .eyebrow{color:var(--brass2)}
+.badges li{background:transparent;border:1px solid rgba(201,163,92,.8);border-radius:3px;color:var(--ivory)}
+.badges li.dark{background:var(--ivory);color:var(--leather);border-color:var(--ivory)}
+.badges li.gold{background:var(--brass);color:#241407;border-color:var(--brass)}
+.hp-main-wrap{border-radius:150px 150px 6px 6px;border:1px solid var(--brass);outline:1px solid rgba(201,163,92,.45);outline-offset:5px;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.hero-photo .hp-sub{border-radius:6px;border:1px solid rgba(201,163,92,.7)}
+.hero-caption{color:#cbb995}
+.stamp{background:linear-gradient(150deg,#5a3a22,#3a2417 70%);color:var(--ivory);border:1px solid var(--brass2);border-radius:4px;transform:rotate(-3deg);box-shadow:0 14px 28px rgba(0,0,0,.4)}
+.stamp::before{content:"";position:absolute;top:8px;left:8px;width:7px;height:7px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#e8cf96,var(--brass) 70%)}
+.stamp::after{inset:5px;border:1.5px dashed rgba(246,239,226,.75);border-radius:2px}
+.stamp small{color:var(--brass2);padding-left:14px}
+.stamp strong{color:var(--ivory)}
+.trial-card{background:var(--ivory);border:1px solid var(--brass);outline:1px solid rgba(169,126,63,.4);outline-offset:4px;border-radius:6px;color:var(--ink)}
+.trial-card .tc-label{color:var(--leather)}
+.trial-card .tc-label .tag{background:var(--leather);color:var(--brass2);border-radius:2px}
+.trial-card .tc-spec,.trial-card .tc-price{color:var(--leather)}
+.hero-sub-cta a{color:var(--leather)}
+
+.trust{background:#1e1108;border-bottom:3px double var(--brass)}
+.trust .t-num{font-family:"Cormorant Garamond","Noto Serif JP",serif;color:var(--ivory);letter-spacing:.03em}
+.trust .t-num.gold{color:var(--brass2)}
+.trust .t-label{color:#cbb995}
+
+.card,.check-list li,.worry-list li,.plan-row,.included-grid li,details.faq,.access-card,.voice-card{background:#fffaf0;border:1px solid #cbb488;border-radius:6px;box-shadow:0 4px 14px rgba(58,36,23,.06)}
+.card h3,.worry-list li,.check-list li b,.flow b,.included-grid li,details.faq summary{color:var(--leather)}
+.num{font-family:"Cormorant Garamond","Noto Serif JP",serif;color:var(--brass);font-size:16px}
+.check-list li{border-radius:6px}
+.check-list li::before{background:var(--leather);color:var(--brass2);border:1px solid var(--brass);border-radius:3px;transform:rotate(45deg)}
+.white-sec{background:#f1e7d3;border-block:3px double var(--line)}
+.eval-tags li,.qual li{border-color:var(--brass);color:var(--leather);border-radius:3px;background:transparent}
+.qual li{background:#fffaf0}
+.note-box{background:var(--paper2);border:1px solid var(--line);border-radius:6px}
+.note-box b{color:var(--leather)}
+.flow li{border-top:1px solid var(--line)}
+.flow li::before{background:var(--leather);color:var(--brass2);border:1px solid var(--brass);border-radius:3px;transform:rotate(45deg);font-family:"Cormorant Garamond",serif}
+.price-line{color:var(--leather)}
+
+.enroll-banner{background:linear-gradient(150deg,#4a2e1b,var(--leather2));border:1px solid var(--brass);outline:1px solid rgba(169,126,63,.4);outline-offset:4px;border-radius:6px;color:var(--ivory)}
+.enroll-banner .eb-normal{color:#d6c5a3}
+.enroll-banner .eb-free b{color:var(--brass2)}
+.plan-row .pr-head{background:var(--paper2)}
+.plan-row .pr-times,.plan-row .pr-price{color:var(--leather)}
+.plan-row .pr-col.cont{background:#f3e8cf}
+.plan-row .pr-col.cont .pr-label{color:#7d5a24}
+.plan-row .pr-col.cont .pr-price{color:#7d5a24}
+.unlimited,.lab-card{background:linear-gradient(155deg,#4a2e1b,var(--leather2));border:1px solid var(--brass);outline:1px solid rgba(169,126,63,.35);outline-offset:4px;border-radius:6px;color:var(--ivory)}
+.unlimited .ul-tag{background:var(--brass);color:#241407;border-radius:2px}
+.unlimited h3,.lab-card h3,.unlimited .ul-price{color:var(--ivory)}
+.unlimited p,.lab-card p{color:#d6c5a3}
+.unlimited li{color:#eadfc8}
+.unlimited li::before{color:var(--brass2)}
+.lab-card .free{color:var(--brass2)}
+.trainer-photo{border-radius:6px;border:1px solid var(--brass);outline:1px solid rgba(169,126,63,.4);outline-offset:5px}
+.trainer .role{color:#7d5a24}
+.access-card dt{color:#7d5a24}
+.voice-card .stars{color:var(--brass)}
+.final-cta{background:radial-gradient(900px 420px at 50% -10%,#5a3a22 0%,rgba(90,58,34,0) 55%),linear-gradient(160deg,#3d2617,var(--leather2));border-top:3px double var(--brass);color:var(--ivory)}
+.final-cta h2{color:var(--ivory);border-bottom:none}
+.final-cta p{color:#d6c5a3}
+.final-cta .fc-price{color:var(--ivory)}
+footer{background:#efe4cf;border-top:3px double var(--brass)}
+footer .f-name{font-family:"Cormorant Garamond","Noto Serif JP",serif;font-size:22px;color:var(--leather)}
+footer nav a{color:var(--leather)}
+@media (max-width:960px){
+  .hp-main-wrap{border-radius:110px 110px 6px 6px}
+  .bottom-cta{background:rgba(247,241,227,.98);border-top:3px double var(--brass);box-shadow:0 -8px 24px rgba(58,36,23,.14)}
+  .bottom-cta .bc-text .bc-2{color:var(--leather)}
+}
+</style>
+<link rel="canonical" href="https://www.valerioluana.com/jvp.html" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="乗馬専用パーソナルトレーニング JVP｜ライダーの身体から悩みを解く" />
+<meta property="og:description" content="形を直すのではなく、悩みが起きやすい身体の条件を直す。体験トレーニングは60分＋40分、対面（文京区白山）／オンライン。料金はキャンペーンにより変動します。AI騎乗フォーム分析アプリは最初の1回無料。" />
+<meta property="og:url" content="https://www.valerioluana.com/jvp.html" />
+<meta property="og:image" content="https://www.valerioluana.com/assets/trainer-nohara.jpg" />
+<meta property="og:site_name" content="VaLerio Luana" />
+<meta property="og:locale" content="ja_JP" />
+<meta name="twitter:card" content="summary_large_image" />
+</head>
+<body>
+
+<header>
+  <div class="wrap header-in">
+    <a class="logo" href="index.html" aria-label="VaLerio Luana トップへ">
+      <span class="name">VaLerio Luana</span><br>
+      <span class="sub">乗馬専用パーソナルトレーニング JVP</span>
+    </a>
+    <nav class="main" aria-label="メニュー">
+      <a href="#about">JVPの考え方</a>
+      <a href="#trial">体験トレーニング</a>
+      <a href="#price">料金</a>
+      <a href="#lab">RIDER LAB</a>
+      <a href="#voice">お客様の声</a>
+      <a href="#trainer">トレーナー</a>
+      <a href="#access">アクセス</a>
+    </nav>
+    <a class="btn btn-line header-cta" href="https://lin.ee/98BCTfx" target="_blank" rel="noopener">LINEで相談</a>
+  </div>
+</header>
+
+<section class="riding-video" style="padding:0;background:#2a1a0f">
+  <div class="wrap" style="padding-top:28px;padding-bottom:28px">
+    <video autoplay muted loop playsinline preload="metadata" poster="assets/jvp-riding-poster.jpg" style="width:100%;display:block;border:1px solid #b08d57;outline:3px double rgba(176,141,87,.55);outline-offset:-9px;background:#000">
+      <source src="assets/jvp-riding.mp4" type="video/mp4">
+    </video>
+  </div>
+</section>
+
+<main id="top">
+
+<div class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow">JVP — Personal Training for Riders</p>
+      <h1><span class="phrase">乗馬の悩みを、</span><span class="phrase"><span class="accent">ライダーの身体</span>から解く</span></h1>
+      <p class="hero-lead">JVPは<b>乗馬専用パーソナルトレーニング</b>です。形を直すのではなく、悩みが起きやすい身体の条件を直します。</p>
+      <p class="hero-note">言われてもできないことには、身体側の理由があります。その条件を見つけて整えることが、騎乗を変える近道です。</p>
+      <ul class="badges">
+        <li class="gold">乗馬専用トレーニング</li>
+        <li>対面／オンライン</li>
+        <li>白山駅 徒歩5分</li>
+      </ul>
+      <div class="trial-card">
+        <p class="tc-label"><span class="tag">初めての方へ</span>体験トレーニング</p>
+        <div class="tc-main">
+          <span class="tc-spec">60分＋40分</span>
+          <span class="tc-price"><span class="nowrap">料金はキャンペーンにより変動</span></span>
+          <span class="tc-was">（初回限定・事前払い／詳細は公式LINEで）</span>
+        </div>
+        <p class="tc-sub">対面／オンライン同価格。カウンセリングと身体チェックから、今の悩みの原因を一緒に確認します。</p>
+        <a class="btn btn-line" href="https://lin.ee/98BCTfx" target="_blank" rel="noopener">
+          <svg class="line-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.48 3 2 6.58 2 11c0 3.94 3.46 7.24 8.13 7.87.32.07.75.21.86.48.1.25.06.63.03.88l-.14.86c-.04.26-.2 1.01.88.55 1.09-.46 5.87-3.46 8.01-5.92C21.27 14.06 22 12.6 22 11c0-4.42-4.48-8-10-8z"/></svg>
+          公式LINEで体験を相談する
+        </a>
+        <p class="hero-sub-cta"><a href="https://jvp-rider-lab.netlify.app/" target="_blank" rel="noopener">まずはAI騎乗フォーム分析を無料で試す →</a></p>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <div class="hero-photo">
+        <div class="hp-main-wrap">
+          <img src="assets/jvp-horse.jpg" alt="青空の下、馬場でこちらを向く馬" fetchpriority="high">
+        </div>
+        <img class="hp-sub" src="assets/stretch-guidance.jpg" alt="一人ひとりの体力に合わせたストレッチ指導のようす">
+      </div>
+      <figcaption class="hero-caption">対面はVaLerio Luana（文京区白山）で実施</figcaption>
+    </figure>
+  </div>
+</div>
+
+<div class="trust">
+  <div class="wrap trust-in">
+    <div><div class="t-num gold">乗馬専用</div><div class="t-label">ライダーの身体に特化</div></div>
+    <div><div class="t-num">60分＋40分</div><div class="t-label">体験トレーニング</div></div>
+    <div><div class="t-num">対面／オンライン</div><div class="t-label">同価格で選べます</div></div>
+  </div>
+</div>
+
+<section id="worries">
+  <div class="wrap">
+    <p class="eyebrow">Worries</p>
+    <h2><span class="phrase">こんな悩み、</span><span class="phrase">ありませんか</span></h2>
+    <p class="lead">レッスンで言われてもできない。その背景には、身体の条件が隠れていることがあります。</p>
+    <ul class="worry-list">
+      <li>前傾になる</li>
+      <li>膝が鞍から離れる</li>
+      <li>お尻が跳ねる</li>
+      <li>馬が動かない</li>
+      <li>力を抜けない</li>
+    </ul>
+    <p class="note-box">同じ悩みでも、原因は人ごとに違います。<b>形だけを直そうとする前に、なぜそうなるのか</b>を身体から確認することが大切です。</p>
+  </div>
+</section>
+
+<section class="white-sec" id="about">
+  <div class="wrap">
+    <p class="eyebrow">About JVP</p>
+    <h2><span class="phrase">JVPの考え方</span></h2>
+    <p class="lead">JVPが直すのは、騎乗の「形」そのものではありません。悩みが起きやすい<b>身体の条件</b>です。条件が整えば、言われたことが身体でできるようになります。</p>
+    <ul class="check-list">
+      <li><b>形を直すのではなく、条件を直す</b>：前傾・膝の離れ・お尻の跳ねなど、悩みが起きやすい身体の条件に目を向けます。</li>
+      <li><b>原因は人ごとに違う</b>：同じ悩みでも、制限になっている要素は一人ひとり異なります。</li>
+      <li><b>体幹＝腹筋だけではない</b>：体幹は腹筋だけを指すものではありません。全身のつながりで見ていきます。</li>
+    </ul>
+  </div>
+</section>
+
+<section id="evaluation">
+  <div class="wrap">
+    <p class="eyebrow">Evaluation</p>
+    <h2><span class="phrase">全身を評価し、</span><span class="phrase">騎乗と照らし合わせる</span></h2>
+    <p class="lead">JVPでは、次の要素を全身で評価します。評価だけで原因を決めつけず、実際の騎乗と照らし合わせて考えます。</p>
+    <ul class="eval-tags">
+      <li>筋力</li>
+      <li>パワー</li>
+      <li>持久力</li>
+      <li>可動性</li>
+      <li>安定性</li>
+      <li>協調性</li>
+      <li>運動制御</li>
+    </ul>
+    <div class="grid2">
+      <article class="card">
+        <div class="card-body">
+          <p class="num">01</p>
+          <h3>JVP Ability Score</h3>
+          <p>対面で行う身体能力診断です。今の身体の状態を評価し、騎乗の悩みとのつながりを確認します。詳細は公式LINEからお問い合わせください。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-body">
+          <p class="num">02</p>
+          <h3>継続のペース</h3>
+          <p>継続する場合は、月1〜2回ペースが目安です。身体の使い方を定期的に見直しながら進めていきます。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="white-sec" id="trial">
+  <div class="wrap">
+    <p class="eyebrow">Trial</p>
+    <h2><span class="phrase">体験トレーニング</span></h2>
+    <p class="lead"><span class="nowrap">60分＋40分</span>の2回、初回限定・事前払い。料金はキャンペーンにより変動します。対面／オンラインどちらでも受けられます。</p>
+    <div class="grid2">
+      <article class="card">
+        <div class="ph"><img src="assets/personal-training.jpg" alt="対面パーソナルトレーニングのようす" loading="lazy"></div>
+        <div class="card-body">
+          <h3>対面</h3>
+          <p>VaLerio Luana（文京区白山、白山駅徒歩5分）で実施します。</p>
+          <ol class="flow">
+            <li><div><b>カウンセリング</b></div></li>
+            <li><div><b>身体チェック</b></div></li>
+            <li><div><b>原因分析</b></div></li>
+            <li><div><b>身体の使い方の確認</b></div></li>
+            <li><div><b>トレーニング</b></div></li>
+          </ol>
+        </div>
+      </article>
+      <article class="card">
+        <div class="ph"><img src="assets/jvp-online.jpg" alt="自宅で画面越しにトレーナーの指導を受けるようす（イメージ）" loading="lazy"></div>
+        <div class="card-body">
+          <h3>オンライン</h3>
+          <p>遠方の方も受けられます。騎乗動画がなくても可能です。</p>
+          <ol class="flow">
+            <li><div><b>カウンセリング</b></div></li>
+            <li><div><b>騎乗フォーム分析</b></div></li>
+            <li><div><b>身体チェック</b></div></li>
+            <li><div><b>原因分析</b></div></li>
+            <li><div><b>トレーニング</b></div></li>
+          </ol>
+        </div>
+      </article>
+    </div>
+    <p class="note-box">体験は <b><span class="nowrap">60分＋40分</span></b>の2回、初回限定・事前払い。料金はキャンペーンにより変動します。現在の料金はJVP公式LINEでご確認ください。</p>
+  </div>
+</section>
+
+<section id="price">
+  <div class="wrap">
+    <p class="eyebrow">Price</p>
+    <h2><span class="phrase">月額料金プラン</span></h2>
+    <p class="lead">乗馬のパフォーマンス向上のための、完全パーソナルトレーニング。1回<span class="nowrap">40分</span>、料金はすべて税込です。</p>
+
+    <div class="enroll-banner">
+      <span class="eb-label">入会金</span>
+      <span class="eb-normal">通常 <span class="nowrap">55,000円（税込）</span></span>
+      <span class="eb-free"><span class="phrase">体験当日のご入会で</span> <b>0円</b></span>
+    </div>
+
+    <div class="plan-list">
+      <div class="plan-row">
+        <div class="pr-head"><div class="pr-times">月1回</div><div class="pr-desc">メンテナンスやフォームチェックにおすすめ</div></div>
+        <div class="pr-col"><div class="pr-label">通常プラン（月額）</div><div class="pr-price">13,500<small>円</small></div><div class="pr-per">1回あたり 13,500円</div></div>
+        <div class="pr-col cont"><div class="pr-label">6ヶ月継続プラン（月額）</div><div class="pr-price">12,500<small>円</small></div><div class="pr-per">1回あたり 12,500円</div></div>
+      </div>
+      <div class="plan-row">
+        <div class="pr-head"><div class="pr-times">月2回</div><div class="pr-desc">定期的に身体を整え、パフォーマンスを維持したい方に</div></div>
+        <div class="pr-col"><div class="pr-label">通常プラン（月額）</div><div class="pr-price">27,000<small>円</small></div><div class="pr-per">1回あたり 13,500円</div></div>
+        <div class="pr-col cont"><div class="pr-label">6ヶ月継続プラン（月額）</div><div class="pr-price">25,000<small>円</small></div><div class="pr-per">1回あたり 12,500円</div></div>
+      </div>
+      <div class="plan-row">
+        <div class="pr-head"><div class="pr-times">月3回</div><div class="pr-desc">しっかり取り組みたい方におすすめ</div></div>
+        <div class="pr-col"><div class="pr-label">通常プラン（月額）</div><div class="pr-price">38,000<small>円</small></div><div class="pr-per">1回あたり 約12,667円</div></div>
+        <div class="pr-col cont"><div class="pr-label">6ヶ月継続プラン（月額）</div><div class="pr-price">33,000<small>円</small></div><div class="pr-per">1回あたり 11,000円</div></div>
+      </div>
+      <div class="plan-row">
+        <div class="pr-head"><div class="pr-times">月4回</div><div class="pr-desc">より早く結果を出したい方におすすめ</div></div>
+        <div class="pr-col"><div class="pr-label">通常プラン（月額）</div><div class="pr-price">48,000<small>円</small></div><div class="pr-per">1回あたり 12,000円</div></div>
+        <div class="pr-col cont"><div class="pr-label">6ヶ月継続プラン（月額）</div><div class="pr-price">42,000<small>円</small></div><div class="pr-per">1回あたり 10,500円</div></div>
+      </div>
+    </div>
+
+    <div class="unlimited">
+      <span class="ul-tag">6ヶ月継続会員限定</span>
+      <h3><span class="phrase">受け放題オプション</span></h3>
+      <p>短期間で集中的に取り組みたい方におすすめ。受付は<span class="nowrap">3名まで</span>、<span class="nowrap">1ヶ月のみ</span>利用可能（連続利用は不可）です。</p>
+      <div class="ul-price">79,800<small>円（税込）</small></div>
+      <ul>
+        <li>1日1回まで（1回40分）</li>
+        <li>同時予約は2回まで（受講後に次回予約が可能）</li>
+        <li>1ヶ月のみ利用可能（連続利用は不可）</li>
+        <li>当日キャンセルは消化扱いとなります（無断キャンセルは利用停止の対象となります）</li>
+      </ul>
+    </div>
+
+    <h3 style="margin:36px 0 0;font-size:21px"><span class="phrase">月額プランに含まれるサービス</span></h3>
+    <ul class="included-grid">
+      <li>身体の評価・<br>アセスメント</li>
+      <li>LINEでの<br>質問サポート</li>
+      <li>動画フォーム<br>チェック</li>
+      <li>自宅トレーニング<br>メニューのご提案・更新</li>
+      <li>定期的な進捗確認で<br>目標達成をサポート</li>
+    </ul>
+
+    <ul class="price-notes">
+      <li>料金はすべて税込です。</li>
+      <li>ご契約は1か月ごとの自動更新となります。</li>
+      <li>6ヶ月継続プランは6ヶ月の継続が条件となります。</li>
+      <li>ご予約の変更・キャンセルは前日までにご連絡をお願いいたします。</li>
+      <li>休会・退会については、規定に基づき対応いたします。詳細はお問い合わせください。</li>
+    </ul>
+  </div>
+</section>
+
+<section id="lab">
+  <div class="wrap lab-grid">
+    <div>
+      <p class="eyebrow">JVP Rider Lab</p>
+      <h2><span class="phrase">AI騎乗フォーム分析</span><span class="phrase">アプリ</span></h2>
+      <p class="lead">JVP RIDER LABは、騎乗動画からフォームを分析するアプリです。まずは無料で、今の騎乗を確認してみてください。動画は端末内で処理されます。</p>
+      <ul class="check-list">
+        <li><b>最初の1回は無料</b>：その後は月1回無料で使えます。</li>
+        <li><b>動画は端末内で処理</b>：分析はお使いの端末の中で行われます。</li>
+      </ul>
+    </div>
+    <div class="lab-card">
+      <h3>JVP RIDER LAB</h3>
+      <p class="free"><span class="phrase">最初の1回無料、</span><span class="phrase">その後も月1回無料</span></p>
+      <p>騎乗動画を分析して、今のフォームを確認できます。体験トレーニングの前に、まず自分の騎乗を見てみる入口としてどうぞ。</p>
+      <a class="btn btn-line" href="https://jvp-rider-lab.netlify.app/" target="_blank" rel="noopener">無料でフォーム分析を試す</a>
+    </div>
+  </div>
+</section>
+
+<section class="white-sec trainer" id="trainer">
+  <div class="wrap trainer-grid">
+    <div class="trainer-photo"><img src="assets/trainer-nohara.jpg" alt="トレーナーの野原瑞生" loading="lazy"></div>
+    <div>
+      <p class="eyebrow">Trainer</p>
+      <h3>野原 瑞生</h3>
+      <p class="role">JVPトレーナー／VaLerio Luana</p>
+      <p class="body">乗馬の悩みを、ライダーの身体から解く。形を直すのではなく、悩みが起きやすい身体の条件を整えることを大切に、対面・オンラインでトレーニングを行っています。</p>
+      <ul class="qual">
+        <li>NESTA認定パーソナルフィットネストレーナー</li>
+        <li>高齢者運動指導士</li>
+      </ul>
+      <p class="hero-sub-cta" style="text-align:left"><a href="https://www.instagram.com/jvphorseriding/" target="_blank" rel="noopener">Instagram @jvphorseriding →</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== お客様の声 ===== -->
+<section id="voice">
+  <div class="wrap">
+    <p class="eyebrow">Voice</p>
+    <h2>お客様の声</h2>
+    <p class="lead">Googleレビュー <b>4.9（75件）</b></p>
+    <div class="grid3">
+      <article class="voice-card">
+        <p class="stars">★★★★★</p>
+        <p>クラブでレッスン中に言われたことが、理解はできるのだけど実際には身体がついていかずにできないことに悩んでいました。ジムでのトレーニングでは、自分のペースで動作をひとつひとつ確認しながら進めて頂けるので、身体の使い方がわかってきました。</p>
+        <p class="who">Googleの口コミ ／ ★5・5か月前</p>
+      </article>
+      <article class="voice-card">
+        <p class="stars">★★★★★</p>
+        <p>初めて乗馬専門のパーソナルトレーニングを受けました。長年悩んでいた悪い癖や姿勢の改善方法を具体的に教えていただき、少しずつではありますが、騎乗の感覚が良くなってきています！</p>
+        <p class="who">Googleの口コミ ／ ★5・5か月前</p>
+      </article>
+      <article class="voice-card">
+        <p class="stars">★★★★★</p>
+        <p>何となく上手くならないという漠然とした悩みがあり、また馬場馬術の1級を受けたいと思い騎乗の課題を知りたくレッスンを受けさせていただきました。騎乗や経路走行での課題の解決のためのレッスンをしていただき、実馬での練習でも課題が少しずつ克服できていると思います。</p>
+        <p class="who">Googleの口コミ ／ ★5・5か月前</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <p class="eyebrow">Q &amp; A</p>
+    <h2>よくある質問</h2>
+    <div class="faq-list">
+      <details class="faq">
+        <summary>体験トレーニングはどこで受けられますか？</summary>
+        <div class="a"><p>対面はVaLerio Luana（東京都文京区白山1-26-17 フィル・パーク白山ヒルズ2階、白山駅徒歩5分）で実施します。オンラインでも受けられ、対面／オンライン同価格です。</p></div>
+      </details>
+      <details class="faq">
+        <summary>オンラインの体験に騎乗動画は必要ですか？</summary>
+        <div class="a"><p>動画がなくても可能です。カウンセリング、騎乗フォーム分析、身体チェック、原因分析、トレーニングの流れで進めます。</p></div>
+      </details>
+      <details class="faq">
+        <summary>体験トレーニングの料金を教えてください。</summary>
+        <div class="a"><p>60分＋40分の2回です。料金はキャンペーンにより変動しますので、現在の料金は公式LINEでご確認ください。初回限定・事前払いです。</p></div>
+      </details>
+      <details class="faq">
+        <summary>JVP RIDER LABは無料で使えますか？</summary>
+        <div class="a"><p>最初の1回は無料で、その後は月1回無料です。動画は端末内で処理されます。</p></div>
+      </details>
+      <details class="faq">
+        <summary>継続する場合はどのくらいのペースですか？</summary>
+        <div class="a"><p>月1〜2回ペースが目安です。</p></div>
+      </details>
+      <details class="faq">
+        <summary>申し込み・相談はどこからできますか？</summary>
+        <div class="a"><p>JVP公式LINEからお問い合わせください。</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="white-sec" id="access">
+  <div class="wrap">
+    <p class="eyebrow">Access</p>
+    <h2>アクセス</h2>
+    <div class="access-grid">
+      <div class="access-card">
+        <h3>対面の場所</h3>
+        <dl>
+          <div class="row"><dt>場所</dt><dd>VaLerio Luana</dd></div>
+          <div class="row"><dt>住所</dt><dd>東京都文京区白山1-26-17<br>フィル・パーク白山ヒルズ2階</dd></div>
+          <div class="row"><dt>最寄り駅</dt><dd>
+            <ul>
+              <li>都営三田線 白山駅 徒歩5分</li>
+            </ul>
+          </dd></div>
+        </dl>
+      </div>
+      <div class="access-card">
+        <h3>オンライン・お問い合わせ</h3>
+        <dl>
+          <div class="row"><dt>オンライン</dt><dd>体験トレーニングはオンラインでも実施（対面と同価格）</dd></div>
+          <div class="row"><dt>公式LINE</dt><dd><a href="https://lin.ee/98BCTfx" target="_blank" rel="noopener" style="font-weight:700;color:var(--green-d);text-underline-offset:3px">JVP公式LINEを開く →</a></dd></div>
+          <div class="row"><dt>Instagram</dt><dd><a href="https://www.instagram.com/jvphorseriding/" target="_blank" rel="noopener" style="font-weight:700;color:var(--navy);text-underline-offset:3px">@jvphorseriding →</a></dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="final-cta">
+  <div class="wrap">
+    <p class="eyebrow">Trial</p>
+    <h2><span class="phrase">まずは、体験</span><span class="phrase">トレーニングから</span></h2>
+    <p>乗馬の悩みを、ライダーの身体から一緒に確認しましょう。ご相談はJVP公式LINEからどうぞ。</p>
+    <p class="fc-price">60分＋40分</p>
+    <p>料金はキャンペーンにより変動します／初回限定・事前払い</p>
+    <a class="btn btn-line" href="https://lin.ee/98BCTfx" target="_blank" rel="noopener">
+      <svg class="line-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.48 3 2 6.58 2 11c0 3.94 3.46 7.24 8.13 7.87.32.07.75.21.86.48.1.25.06.63.03.88l-.14.86c-.04.26-.2 1.01.88.55 1.09-.46 5.87-3.46 8.01-5.92C21.27 14.06 22 12.6 22 11c0-4.42-4.48-8-10-8z"/></svg>
+      公式LINEで体験を相談する
+    </a>
+    <p class="fc-note">まずはAI騎乗フォーム分析（最初の1回無料）からでも大丈夫です。</p>
+  </div>
+</div>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="f-name">VaLerio Luana</p>
+    <p>乗馬専用パーソナルトレーニング JVP</p>
+    <p>東京都文京区白山1-26-17 フィル・パーク白山ヒルズ2階（白山駅徒歩5分）</p>
+    <nav aria-label="フッターメニュー">
+      <a href="index.html">トップ</a>
+      <a href="gym.html">パーソナルジム</a>
+      <a href="jvp.html">乗馬専用トレーニング JVP</a>
+      <a href="cafe.html">カフェ</a>
+      <a href="cooking/">料理教室</a>
+      <a href="sadou.html">茶道教室</a>
+      <a href="https://lin.ee/98BCTfx" target="_blank" rel="noopener">JVP公式LINE</a>
+      <a href="https://www.instagram.com/jvphorseriding/" target="_blank" rel="noopener">Instagram</a>
+    </nav>
+  </div>
+</footer>
+
+<div class="bottom-cta">
+  <div class="bc-text">
+    <div class="bc-1">体験 60分＋40分</div>
+    <div class="bc-2">料金はLINEで確認</div>
+    <div class="bc-3">対面／オンライン同価格</div>
+  </div>
+  <a class="btn btn-line" href="https://lin.ee/98BCTfx" target="_blank" rel="noopener">LINEで体験相談</a>
+</div>
+
+</body>
+</html>
