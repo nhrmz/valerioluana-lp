@@ -28,7 +28,6 @@ h2.sec-title{font-family:var(--serif);font-size:clamp(24px,3.4vw,34px);color:var
 .sec-lead{color:var(--ink-soft);max-width:640px}
 
 /* draft chip */
-body{padding-top:26px}
 .chip{display:inline-block;font-size:11px;font-weight:700;color:#7A5A00;background:var(--cream);border:1.5px dashed var(--gold);border-radius:3px;padding:2px 10px;letter-spacing:.1em;vertical-align:middle;white-space:nowrap}
 .chip.lg{font-size:13px;padding:6px 14px}
 .note{font-size:12px;color:#7A5A00;background:var(--cream);border-left:3px solid var(--gold);padding:10px 14px;line-height:1.8}
@@ -60,13 +59,13 @@ nav.gnav a:hover{color:var(--gold-soft);border-color:var(--gold-soft)}
 .src-tag{position:absolute;right:10px;bottom:8px;z-index:3;font-size:9px;color:rgba(255,255,255,.7)}
 
 /* generic section */
-section.sec{padding:110px 0}
-section.sec .wrap{padding-bottom:26px}
-.fee-notes{list-style:none;margin:18px 0 64px;padding:0;background:#fff;border:1px solid var(--soil);border-radius:10px;padding:6px 22px}
+section.sec{padding:72px 0}
+
+.fee-notes{list-style:none;margin:18px 0 0;padding:0;background:#fff;border:1px solid var(--soil);border-radius:10px;padding:6px 22px}
 .fee-notes li{font-size:12.5px;color:var(--ink-soft);line-height:1.9;padding:9px 0;border-bottom:1px dashed var(--soil)}
 .fee-notes li:last-child{border-bottom:0}
 .fee-notes li b{color:var(--navy);font-weight:700;margin-right:4px}
-@media(max-width:820px){.fee-notes{margin-bottom:56px}}
+
 
 section.sec.alt{background:#fff}
 .sec-head{margin-bottom:48px}
@@ -139,6 +138,23 @@ section.sec.alt{background:#fff}
 .pack .sz{font-size:11px;letter-spacing:.2em;color:var(--gold);font-weight:700}
 .pack .p{font-family:var(--serif);font-size:26px;color:var(--navy);margin:6px 0 4px}
 .pack .items{font-size:12.5px;color:var(--ink-soft)}
+
+
+/* fee table (desktop) */
+.fee-table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--soil);border-radius:10px;overflow:hidden;font-size:14px}
+.fee-table th{background:var(--field-deep);color:#fff;font-size:12px;letter-spacing:.08em;padding:14px 12px;text-align:center;line-height:1.5}
+.fee-table td{padding:16px 12px;border-top:1px solid var(--soil);text-align:center;vertical-align:middle}
+.fee-table td.pn{text-align:left;font-weight:700;color:var(--navy);font-size:15px;white-space:nowrap}
+.fee-table td.pn small{display:block;font-weight:500;color:var(--ink-soft);font-size:11px}
+.fee-table td small{display:block;color:var(--ink-soft);font-size:11px;line-height:1.6}
+.fee-table td.pr{font-family:var(--serif);font-size:20px;color:var(--field-deep);white-space:nowrap}
+.fee-table tr.pick td{background:#F3F7EC}
+.fee-table tr.pick td.pn::after{content:"全部入り";display:inline-block;margin-left:8px;background:var(--field);color:#fff;font-size:10px;font-weight:700;letter-spacing:.08em;padding:2px 8px;border-radius:999px;vertical-align:middle}
+.plan-guide{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:20px}
+.plan-guide div{background:#fff;border:1px solid var(--soil);border-radius:10px;padding:16px 18px}
+.plan-guide b{display:block;color:var(--navy);font-size:14px;margin-bottom:4px}
+.plan-guide span{font-size:12.5px;color:var(--ink-soft);line-height:1.7}
+@media(max-width:820px){.plan-guide{grid-template-columns:1fr}.fee-table tr.pick{border:2px solid var(--field)}}
 
 /* schedule (signature) */
 .sched{background:var(--navy);color:#EDE7DA}
@@ -330,8 +346,14 @@ blockquote,p,.fee-notes li{text-wrap:pretty}
   <div class="wrap">
     <div class="sec-head rv">
       <div class="num">PLAN</div>
-      <h2 class="sec-title">2つの参加のかたち</h2>
+      <h2 class="sec-title">5つのプラン</h2>
       <p class="sec-lead">受け取りだけのプランから、農業体験・料理教室・パーソナルトレーニングまで含むプランまで、5つの段階をご用意しています。</p>
+    </div>
+
+    <div class="plan-guide rv">
+      <div><b>受け取りだけ</b><span>ベジ会員・シルバーベジ。単発でも利用できます。</span></div>
+      <div><b>農業体験つき</b><span>ゴールド。野菜か惣菜の受け取りに、畑・田んぼの体験が付きます。</span></div>
+      <div><b>全部入り</b><span>プラチナ・プラチナファミリー。料理教室とパーソナルまで含みます。</span></div>
     </div>
 
     <div class="fees">
@@ -341,7 +363,7 @@ blockquote,p,.fee-notes li{text-wrap:pretty}
           <tr><td class="pn">ベジ会員<small>(単発OK)</small></td><td data-l="受取り">野菜パック<small>5種類以上・増量可</small></td><td data-l="農業体験">—</td><td data-l="料理教室">—</td><td data-l="パーソナルトレーニング">—</td><td class="pr" data-l="月会費">3,300円〜<small>増量はお問い合わせ</small></td></tr>
           <tr><td class="pn">シルバーベジ<small>(単発OK)</small></td><td data-l="受取り">惣菜パック<small>6〜7品目</small></td><td data-l="農業体験">—</td><td data-l="料理教室">—</td><td data-l="パーソナルトレーニング">—</td><td class="pr" data-l="月会費">8,800円<small>イベントは都度有料</small></td></tr>
           <tr><td class="pn">ゴールド<small>(年間契約)</small></td><td data-l="受取り">野菜or惣菜<small>どちらか</small></td><td data-l="農業体験">○</td><td data-l="料理教室">—</td><td data-l="パーソナルトレーニング">—</td><td class="pr" data-l="月会費">11,000円</td></tr>
-          <tr><td class="pn">プラチナ<small>(年間契約)</small></td><td data-l="受取り">野菜or惣菜<small>どちらか</small></td><td data-l="農業体験">○</td><td data-l="料理教室">○ 月1回</td><td data-l="パーソナルトレーニング">○ 月1回</td><td class="pr" data-l="月会費">19,800円</td></tr>
+          <tr class="pick"><td class="pn">プラチナ<small>(年間契約)</small></td><td data-l="受取り">野菜or惣菜<small>どちらか</small></td><td data-l="農業体験">○</td><td data-l="料理教室">○ 月1回</td><td data-l="パーソナルトレーニング">○ 月1回</td><td class="pr" data-l="月会費">19,800円</td></tr>
           <tr><td class="pn">プラチナファミリー<small>(年間契約)</small></td><td data-l="受取り">野菜or惣菜<small>どちらか</small></td><td data-l="農業体験">○</td><td data-l="料理教室">○ 月2回</td><td data-l="パーソナルトレーニング">○ 月2回</td><td class="pr" data-l="月会費">29,700円</td></tr>
         </tbody>
       </table>
@@ -352,8 +374,10 @@ blockquote,p,.fee-notes li{text-wrap:pretty}
         <li><b>契約期間:</b>詳細は、説明会・公式LINEでお伝えします</li>
       </ul>
     </div>
+  </div>
+</section>
 
-    <!-- SCHEDULE -->
+<!-- SCHEDULE -->
 <section class="sec sched" id="schedule">
   <div class="wrap">
     <div class="sec-head rv">
@@ -377,7 +401,7 @@ blockquote,p,.fee-notes li{text-wrap:pretty}
     <div class="legend rv">
       <span class="r1"><i></i>田んぼ(栃木・棚田)</span>
       <span class="r2"><i></i>畑(神奈川)</span>
-      <span>※日程は例年の一例です。確定次第差し替え。</span>
+      <span>※日程は例年の目安です。実際の日程は公式LINEでお知らせします。</span>
     </div>
   </div>
 </section>
